@@ -52,9 +52,16 @@ These walkthroughs should include*
 5. Using each item
 6. Using each command word
 7. Updating the player status and score
-   
-![Example Game](https://github.com/VincentA55/App06ZuulBlueJ/blob/main/walkthrough.txt)
+
+Walk through  
+https://github.com/VincentA55/App06ZuulBlueJ/blob/main/walkthrough.txt
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 3 issues and a total of 10 issues*
+1. The map does not update in real time, instead only showing a static image
+2. There are multiple features missing, score, health, multiple items, obstacles.
+3. There is no ending to the game
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. Have the player enter in a name
+2. Have certain items spawn in random locations each time
+3. Have the map show the players precise location 
+4. Have the room give its full description on 1st time entry, and short description on subsequent visits
+5. Include a "save point" to record the players progress 
