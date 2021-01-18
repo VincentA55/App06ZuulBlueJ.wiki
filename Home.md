@@ -28,7 +28,6 @@ The game prototype must include the following new features:-
 ![Use Case Diagram](https://github.com/VincentA55/App06ZuulBlueJ/blob/main/Images/zuulUMLUseCase.png) 
 ### UML Class Diagram (20 marks for 10 classes)   
 ![Basic Design](https://github.com/VincentA55/App06ZuulBlueJ/blob/main/Images/UMLclassDiagram.png)
-*The student should include a more detailed Class Diagram *
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
