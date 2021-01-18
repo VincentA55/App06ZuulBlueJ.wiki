@@ -35,7 +35,13 @@ The game prototype must include the following new features:-
 | 01 | East from Bedroom  | ""go east" from bedroom | Enter bathroom | Enter bathroom | |    
 | 02 | North from Bathroom| "go north" from bathroom | No exit message | "There is no door here!" | |    
 | 03 | Wrong Direction | "Go Home" from Hallway1 | Go where? message | "Go where?! | |  
-| 04 | Return to previous room | "go south from Hallway1 | Enter Bedroom | Enter Bedroom | |  
+| 04 | Return to previous room | "go south" from Hallway1 | Enter Bedroom | Enter Bedroom | |  
+| 05 | Get help | "help" | Help message| Room description + possible commands + map | | 
+| 06 | Look Command | "look" | Item description and name | Item name only appears | | 
+| 07 | Take Command | "take toilet paper" | Item added to inventory | Nothing apparent happens |I could not get the item into the players inventory | 
+| 08 | Quit game | "quit" | Game ends | Game ends | |
+| 09 | Take item that doesn't exist | "take dinosaur egg" | Error message | Nothing |I did not include checks for if an item exists or not |  
+| 10 | Go "Up" | "go up" | Error message | "Go where?" |I initially wanted more options for movement commands | 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
