@@ -38,10 +38,10 @@ The game prototype must include the following new features:-
 | 04 | Return to previous room | "go south" from Hallway1 | Enter Bedroom | Enter Bedroom | |  
 | 05 | Get help | "help" | Help message| Room description + possible commands + map | | 
 | 06 | Look Command | "look" | Item description and name | Item name only appears | | 
-| 07 | Take Command | "take toilet paper" | Item added to inventory | Nothing apparent happens |I could not get the item into the players inventory | 
+| 07 | Take Command | "take" | Item added to inventory | item added to inventory | | 
 | 08 | Quit game | "quit" | Game ends | Game ends | |
 | 09 | Take item that doesn't exist | "take dinosaur egg" | Error message | Nothing |I did not include checks for if an item exists or not |  
-| 10 | Go "Up" | "go up" | Error message | "Go where?" |I initially wanted more options for movement commands | 
+| 10 | Look around | "look" | message letting player know about any items in the room |correct message appears |if there is an item it will give you its description | 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
