@@ -54,7 +54,12 @@ These walkthroughs should include*
 7. Updating the player status and score
 
 Walk through  
+Winning the game 
 https://github.com/VincentA55/App06ZuulBlueJ/blob/main/walkthrough.txt
+
+Losing the game
+https://github.com/VincentA55/App06ZuulBlueJ/blob/main/walkthroughLose.txt
+
 ## Programming Issues (20 marks for 10 issues)
 1. The map does not update in real time, instead only showing a static image
 2. There are multiple features missing, score, health.
