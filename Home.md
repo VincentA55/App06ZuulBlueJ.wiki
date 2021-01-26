@@ -37,7 +37,7 @@ The game prototype must include the following new features:-
 | 03 | Wrong Direction | "Go Home" from Hallway1 | Go where? message | "Go where?! | |  
 | 04 | Return to previous room | "go south" from Hallway1 | Enter Bedroom | Enter Bedroom | |  
 | 05 | Get help | "help" | Help message| Room description + possible commands + map | | 
-| 06 | Look Command | "look" | Item description and name | Item name only appears | | 
+| 06 | Look Command | "look" | Item description and name | Item name and description appear | | 
 | 07 | Take Command | "take" | Item added to inventory | item added to inventory | | 
 | 08 | Quit game | "quit" | Game ends | Game ends | |
 | 09 | Take item that doesn't exist | "take dinosaur egg" | Error message | Nothing |I did not include checks for if an item exists or not |  
@@ -57,8 +57,10 @@ Walk through
 https://github.com/VincentA55/App06ZuulBlueJ/blob/main/walkthrough.txt
 ## Programming Issues (20 marks for 10 issues)
 1. The map does not update in real time, instead only showing a static image
-2. There are multiple features missing, score, health, multiple items, obstacles.
-3. There is no ending to the game
+2. There are multiple features missing, score, health.
+3. The dog obstacle doesn't actually prevent progression
+4. The first item in the inventory always appears as null
+5. Reliance on If statements is a little messy
 ## Application Evaluation (10 Marks for 5 improvements)
 1. Have the player enter in a name
 2. Have certain items spawn in random locations each time
